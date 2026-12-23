@@ -1,31 +1,23 @@
 # Hi, I'm Vivek Kashyap
 
-B.Tech CSE student at GLA University, graduating in 2028. I build Java and JavaScript projects with a focus on backend development, practical applications, and secure coding.
+I'm a Computer Science student at GLA University (B.Tech, 2028). I build web applications with JavaScript and use Java to practice data structures and algorithms. I previously interned in cybersecurity with UP Police.
 
-## Featured projects
+## Selected projects
 
-| Project | What I built |
-| --- | --- |
-| [Placement Tracker](https://github.com/vivekaashyap/placement-tracker) | MERN application for student job applications and admin status management. Includes local AI service endpoints for resume matching and interview questions. |
-| [Vitality](https://github.com/vivekaashyap/wellness-app) | Wellness challenge platform with activity logging, points, leaderboards, and rule-based submission checks. |
-| [Student Record Manager](https://github.com/vivekaashyap/student-record-manager-java) | Java console application with CRUD, input validation, and text-file persistence. 
+### [Placement Tracker](https://github.com/vivekaashyap/placement-tracker)
 
-## Technologies
+Students can browse openings, apply for roles and track their applications. Placement coordinators can post openings and update application statuses. I used JWT authentication and role-based access checks to separate student and admin actions.
 
-- **Languages:** Java, JavaScript
-- **Frontend:** React, Vite
-- **Backend:** Node.js, Express
-- **Database:** MongoDB, SQL
-- **Tools and concepts:** Git, GitHub, OOP, DSA, Linux, OS, DBMS, CN
+**Built with** React, Node.js, Express and MongoDB
 
-## Currently learning
+### [Student Record Manager](https://github.com/vivekaashyap/student-record-manager-java)
 
-- Backend engineering and full-stack development
-- Data structures and algorithms in Java
-- Cyber security fundamentals
+A Java console app for adding, finding, editing and deleting student records. It validates input and saves records to a text file so they remain available between sessions.
 
-## More work
+## Practice and notes
 
-- [Java Practice Lab](https://github.com/vivekaashyap/java-practice-lab)
-- [Computer Science Notes](https://github.com/vivekaashyap/computer-science-notes)
-- [Java DSA Solutions](https://github.com/vivekaashyap/java-dsa-solutions)
+- [Java DSA Solutions](https://github.com/vivekaashyap/java-dsa-solutions) — My solutions to data structure and algorithm problems.
+- [Java Practice Lab](https://github.com/vivekaashyap/java-practice-lab) — Java programming exercises.
+- [Computer Science Notes](https://github.com/vivekaashyap/computer-science-notes) — My study notes on computer science fundamentals.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/vivekaashyap/)
